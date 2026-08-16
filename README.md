@@ -18,6 +18,7 @@ npm start
 
 This opens the app at http://localhost:3000
 
+<<<<<<< HEAD
 ## Publishing to GitHub Pages
 
 The site is live at https://penielbort.github.io/admision-app
@@ -31,6 +32,8 @@ npm run deploy
 
 This builds the app and pushes it to a `gh-pages` branch, which GitHub Pages serves from. First time only, go to your repo's Settings > Pages and make sure the source branch is set to `gh-pages`.
 
+=======
+>>>>>>> 8ce04f790cae02457904b225cba19099e92720cd
 ## Notes
 
 This is a front-end only project, there's no backend or database. Applications are stored in the browser's localStorage, so they're only visible on the device/browser you submitted them from.
