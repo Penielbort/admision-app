@@ -4,10 +4,11 @@ A simple React app for handling school admission applications.
 
 ## What it does
 
-- Shows a form where students can apply for admission (name, email, phone, grade, guardian info, etc.)
-- Saves applications in the browser (localStorage) so they don't disappear on refresh
-- Lists all submitted applications below the form
-- Lets you remove an application from the list
+- Sign up for an account or log in with an existing one
+- Fill out and submit an admission application (name, phone, grade, guardian info, etc.)
+- View a personal dashboard showing your submitted application(s) and their status
+- Change an application's status (Pending / Accepted / Rejected) right from the dashboard, since there's no real school office reviewing it on the backend
+- Everything is saved in the browser (localStorage) so it's still there after a refresh
 
 ## Running it locally
 
@@ -18,7 +19,6 @@ npm start
 
 This opens the app at http://localhost:3000
 
-<<<<<<< HEAD
 ## Publishing to GitHub Pages
 
 The site is live at https://penielbort.github.io/admision-app
@@ -32,8 +32,6 @@ npm run deploy
 
 This builds the app and pushes it to a `gh-pages` branch, which GitHub Pages serves from. First time only, go to your repo's Settings > Pages and make sure the source branch is set to `gh-pages`.
 
-=======
->>>>>>> 8ce04f790cae02457904b225cba19099e92720cd
 ## Notes
 
-This is a front-end only project, there's no backend or database. Applications are stored in the browser's localStorage, so they're only visible on the device/browser you submitted them from.
+This is a front-end only project, there's no backend or database. Accounts and applications are stored in the browser's localStorage, so they're only visible on the device/browser you used, and passwords are not encrypted (fine for a demo, not for a real production app).
