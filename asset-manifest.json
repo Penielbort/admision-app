@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/admision-app/static/css/main.c8b2f95f.css",
+    "main.js": "/admision-app/static/js/main.59db1035.js",
+    "index.html": "/admision-app/index.html",
+    "main.c8b2f95f.css.map": "/admision-app/static/css/main.c8b2f95f.css.map",
+    "main.59db1035.js.map": "/admision-app/static/js/main.59db1035.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c8b2f95f.css",
+    "static/js/main.59db1035.js"
+  ]
+}
