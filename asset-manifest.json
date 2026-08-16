@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/admision-app/static/css/main.c8b2f95f.css",
-    "main.js": "/admision-app/static/js/main.59db1035.js",
+    "main.css": "/admision-app/static/css/main.3928afc7.css",
+    "main.js": "/admision-app/static/js/main.f237aabc.js",
     "index.html": "/admision-app/index.html",
-    "main.c8b2f95f.css.map": "/admision-app/static/css/main.c8b2f95f.css.map",
-    "main.59db1035.js.map": "/admision-app/static/js/main.59db1035.js.map"
+    "main.3928afc7.css.map": "/admision-app/static/css/main.3928afc7.css.map",
+    "main.f237aabc.js.map": "/admision-app/static/js/main.f237aabc.js.map"
   },
   "entrypoints": [
-    "static/css/main.c8b2f95f.css",
-    "static/js/main.59db1035.js"
+    "static/css/main.3928afc7.css",
+    "static/js/main.f237aabc.js"
   ]
 }
